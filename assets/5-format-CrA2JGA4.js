@@ -1,0 +1,1 @@
+function a(t){const r=new Date(t);return Number.isNaN(r.getTime())?t:r.toLocaleDateString("en-GB",{day:"2-digit",month:"short",year:"numeric"})}function n(t){const r=Math.floor(t/60),e=t%60;return`${r}h ${e.toString().padStart(2,"0")}m`}export{a,n as f};
